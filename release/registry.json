@@ -7,20 +7,36 @@
       "bundle_path": "release/bundles/v1.yaml",
       "model": "logix-mini",
       "commit_message": "v1 baseline production",
-      "created_at": "2026-12-12T10:23:55+00:00",
+      "created_at": "2026-12-12T10:29:44+00:00",
+      "langfuse_version": null
+    },
+    {
+      "version": 2,
+      "digest": "sha256:f7d2e53e3c992d43",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2: bổ sung quy tắc P1–P3 và điều kiện chuyển cấp để sửa hai nhóm lỗi đồng hạng của v1",
+      "created_at": "2026-12-12T10:29:44+00:00",
       "langfuse_version": null
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
       "label": "production",
       "from": null,
       "to": 1,
-      "at": "2026-12-12T10:23:55+00:00",
+      "at": "2026-12-12T10:29:44+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T10:29:44+00:00",
+      "reason": "CP4 gate PASS"
     }
   ]
 }
