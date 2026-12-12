@@ -1,0 +1,34 @@
+Langfuse Cloud API verification (private trace links).
+hello-agent (example 1) 1f9ed212abef027b7694ab1688bbf2a9 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/1f9ed212abef027b7694ab1688bbf2a9
+  Observations: call_llm (GENERATION), say_hello (TOOL), call_llm (GENERATION), agent_run [hello_agent] (AGENT), invocation [hello_app] (CHAIN)
+hello-agent-request ff47a48300efa0e4f48f88c1e98bbf70 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/ff47a48300efa0e4f48f88c1e98bbf70
+  Observations: call_llm (GENERATION), say_hello (TOOL), call_llm (GENERATION), agent_run [hello_agent] (AGENT), invocation [hello_app] (CHAIN)
+  Tags: google-adk, cookbook
+  Metadata: example=named-trace
+research-pipeline 2554a4db196eb512275a0e653bd0d850 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/2554a4db196eb512275a0e653bd0d850
+  Observations: call_llm (GENERATION), agent_run [writer] (AGENT), call_llm (GENERATION), agent_run [researcher] (AGENT), invoke_workflow research_pipeline (CHAIN), invocation [hello_app] (CHAIN)
+  call_llm token usage: {'input': 120, 'output': 41, 'output_reasoning_tokens': 572, 'total': 733}
+  call_llm token usage: {'input': 20, 'output': 54, 'output_reasoning_tokens': 336, 'total': 410}
+adk-request 86f48087e0478d24f800e9ef89693597 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/86f48087e0478d24f800e9ef89693597
+  Observations: call_llm (GENERATION), say_hello (TOOL), call_llm (GENERATION), agent_run [hello_agent] (AGENT), invocation [hello_app] (CHAIN), adk-request (SPAN)
+  Score: user-feedback=1.0 (NUMERIC). The answer was helpful.
+v1 T005 03841eb83c4ff529e190cb0f5eb49aa0 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/03841eb83c4ff529e190cb0f5eb49aa0
+  Version: v1-417e8368
+  Observations: lookup_order (TOOL), triage (GENERATION)
+v1 T006 30ed11c06f27bbcfd03e485acf6f62f3 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/30ed11c06f27bbcfd03e485acf6f62f3
+  Version: v1-417e8368
+  Observations: triage (GENERATION)
+v1 T033 f4f6bbdb43c9160cbcef2a1f91613e65 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/f4f6bbdb43c9160cbcef2a1f91613e65
+  Version: v1-417e8368
+  Observations: triage (GENERATION)
+v2 T033 0344604440e4e1707c60a87a0ed5b78e https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/0344604440e4e1707c60a87a0ed5b78e
+  Version: cand-f7d2e53e
+  Observations: triage (GENERATION)
+v3 T005 7fe762517737d3c04f12d13c9fda67f5 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/7fe762517737d3c04f12d13c9fda67f5
+  Version: v3-ae0ba3c9
+  Observations: lookup_order (TOOL), triage (GENERATION)
+  JSON không hợp lệ (finish_reason=length)
+v3 T006 babf25f7d4f37244a2390f5ea573e157 https://cloud.langfuse.com/project/cmxk6u79l077dad0kkacx7ucx/traces/babf25f7d4f37244a2390f5ea573e157
+  Version: v3-ae0ba3c9
+  Observations: triage (GENERATION)
+  JSON không hợp lệ (finish_reason=length)

@@ -1,0 +1,16 @@
+> python src/run.py release --candidate release/bundles/v3-hotfix.yaml
+baseline : n=20 (chấm 20, coverage 100.0%) | score 93.3% [cat 95.0%, pri 95.0%, esc 90.0%] | json_valid 100.0% | tool_err 0.0% | p95 1131 ms | cost/item $0.000080
+candidate: n=20 (chấm 20, coverage 100.0%) | score 0.0% [cat 0.0%, pri 0.0%, esc 0.0%] | json_valid 0.0% | tool_err 0.0% | p95 1001 ms | cost/item $0.000067
+
+GATE (gate-v1): FAIL
+  [X  ] json_valid_rate          0.0000 >= 0.95
+  [OK ] tool_error_rate          0.0000 <= 0.05
+  [X  ] score_drop               0.9333 <= 0.02
+  [OK ] p95_latency_ratio        0.8850 <= 1.3
+  [OK ] cost_ratio               0.8375 <= 2.0
+  - json_valid_rate = 0, cần >= 0.95.
+  - score_drop = 0.933333, cần <= 0.02.
+
+=> BLOCKED | release rel-9e4d012c45 | candidate v3 | production hiện tại: v2
+   evidence: {'baseline': 'submission/reports/rel-9e4d012c45-baseline.json', 'candidate': 'submission/reports/rel-9e4d012c45-candidate.json', 'gate': 'submission/reports/rel-9e4d012c45-gate.json'}
+Exit code: 0

@@ -1,0 +1,4 @@
+> python src/run.py rollback --to-version 2 --reason "Khoi phuc JSON sau khi max_tokens=40 cat output" --ticket INC-2601
+Đã rollback: production -> v2 (release rel-6d8e05c93b)
+Exit code: 0
+Wall time including CLI startup and log capture: 3.412 s

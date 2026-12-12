@@ -1,0 +1,5 @@
+> python src/run.py eval --label production
+v3-hotfix.yaml [sha256:ae0ba3c930eca776] dataset ds-c053989d6e
+  n=20 (chấm 20, coverage 100.0%) | score 0.0% [cat 0.0%, pri 0.0%, esc 0.0%] | json_valid 0.0% | tool_err 0.0% | p95 1001 ms | cost/item $0.000067
+  report: submission\reports\eval-v3-hotfix-ae0ba3c9.json
+Exit code: 0

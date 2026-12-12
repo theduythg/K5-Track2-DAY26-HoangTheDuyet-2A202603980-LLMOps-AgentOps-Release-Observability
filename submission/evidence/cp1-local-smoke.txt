@@ -1,0 +1,4 @@
+Python 3.13.18, Google ADK 2.16.1, Langfuse 4.18.0, OpenInference Google ADK 1.1.12.
+Gemini responses were stubbed locally, score calls were intercepted, and spans were exported in memory.
+PASS: local tool spans, trace attributes, workflow state handoff, and score trace ID.
+In-memory spans: 22. No data was sent to Langfuse Cloud or Gemini.

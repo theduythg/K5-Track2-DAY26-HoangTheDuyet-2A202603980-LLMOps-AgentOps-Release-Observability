@@ -1,0 +1,28 @@
+Langfuse client is authenticated and ready!
+
+=== Part 1: Google ADK + Langfuse ===
+
+--- Example 1: Hello world agent with a tool call ---
+Hello Langfuse 👋
+
+--- Example 2: Named and filterable traces ---
+Hello Langfuse 👋
+
+--- Example 3: Multi-agent pipeline with Workflow ---
+[researcher] * Langfuse is an open-source LLM engineering platform designed for observability, prompt management, and application evaluation.
+* It allows developers to track costs, latency, and detailed execution traces by integrating with popular frameworks like OpenAI, LangChain, and LlamaIndex.
+[writer] Langfuse is a handy open-source platform that helps developers easily monitor performance, manage prompts, and track costs for their LLM applications across popular tools like OpenAI, LangChain, and LlamaIndex.
+
+--- Example 4: Score traces with user feedback ---
+Hello Langfuse 👋
+Scored trace_id: 86f48087e0478d24f800e9ef89693597
+hello-agent (example 1) 1f9ed212abef027b7694ab1688bbf2a9 https://cloud.langfuse.com/project/[REDACTED]/traces/1f9ed212abef027b7694ab1688bbf2a9
+  Spans: execute_tool say_hello, call_llm, call_llm, agent_run [hello_agent], invocation [hello_app]
+hello-agent-request ff47a48300efa0e4f48f88c1e98bbf70 https://cloud.langfuse.com/project/[REDACTED]/traces/ff47a48300efa0e4f48f88c1e98bbf70
+  Spans: execute_tool say_hello, call_llm, call_llm, agent_run [hello_agent], invocation [hello_app]
+research-pipeline 2554a4db196eb512275a0e653bd0d850 https://cloud.langfuse.com/project/[REDACTED]/traces/2554a4db196eb512275a0e653bd0d850
+  Spans: call_llm, agent_run [researcher], call_llm, agent_run [writer], invoke_workflow research_pipeline, invocation [hello_app]
+adk-request 86f48087e0478d24f800e9ef89693597 https://cloud.langfuse.com/project/[REDACTED]/traces/86f48087e0478d24f800e9ef89693597
+  Spans: execute_tool say_hello, call_llm, call_llm, agent_run [hello_agent], invocation [hello_app], adk-request
+
+Exit code: 0

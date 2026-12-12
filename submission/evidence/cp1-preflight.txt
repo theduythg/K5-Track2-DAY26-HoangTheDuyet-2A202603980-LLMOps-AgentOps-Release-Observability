@@ -1,0 +1,3 @@
+> python src/part1_adk_tracing.py
+Thiếu biến môi trường: LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, GOOGLE_API_KEY -> điền vào .env
+Exit code: 1

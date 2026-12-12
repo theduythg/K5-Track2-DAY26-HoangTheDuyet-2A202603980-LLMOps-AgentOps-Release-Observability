@@ -7,20 +7,59 @@
       "bundle_path": "release/bundles/v1.yaml",
       "model": "logix-mini",
       "commit_message": "v1 baseline production",
-      "created_at": "2026-12-12T10:23:55+00:00",
-      "langfuse_version": null
+      "created_at": "2026-12-12T09:09:02+00:00",
+      "langfuse_version": 1
+    },
+    {
+      "version": 2,
+      "digest": "sha256:f7d2e53e3c992d43",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2: bổ sung quy tắc P1–P3 và điều kiện chuyển cấp để sửa hai nhóm lỗi đồng hạng của v1",
+      "created_at": "2026-12-12T09:09:27+00:00",
+      "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:ae0ba3c930eca776",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Giảm chi phí output token theo yêu cầu tài chính",
+      "created_at": "2026-12-12T09:09:44+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
       "label": "production",
       "from": null,
       "to": 1,
-      "at": "2026-12-12T10:23:55+00:00",
+      "at": "2026-12-12T09:09:03+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T09:09:35+00:00",
+      "reason": "rel-15b14c3a20: eval gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T09:09:52+00:00",
+      "reason": "rel-953f340edc: emergency-promotion-v1 — Dien tap Day26: Sales yeu cau ap dung khan giam chi phi output (INC-2601)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T09:10:00+00:00",
+      "reason": "rollback: Khoi phuc JSON sau khi max_tokens=40 cat output (INC-2601)"
     }
   ]
 }
